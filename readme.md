@@ -57,10 +57,10 @@ Built using **React Native (Expo)** with a focus on **clean data modeling, scala
 ## 📦 Project Structure
 
 src/
-├─ components/
-├─ screens/
-├─ store/
-├─ utils/
+- ├─ components/
+- ├─ screens/
+- ├─ store/
+- ├─ utils/
 
 
 ---
